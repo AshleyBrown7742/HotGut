@@ -25,7 +25,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav{display:flex;gap:20px;flex-wrap:wrap}
 nav a{font-weight:700;text-decoration:none;padding:10px 0}
 nav a:hover{text-decoration:underline}
-.hero{padding:24px 0 72px}
+.hero{padding:24px 0 64px}
 .frame{border:10px solid var(--cobalt);border-radius:28px;background:var(--pink);padding:56px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:24px}
 .hero h1{font-size:clamp(4.5rem,16vw,11rem);text-shadow:7px 7px 0 var(--red)}
 .slogan{font-style:italic;font-weight:800;color:var(--red);font-size:clamp(1.5rem,4vw,2.4rem);margin:0}
@@ -92,8 +92,8 @@ footer a{color:var(--pink)}
 .band h2,.lab h2{text-shadow:none!important}
 footer .display{text-shadow:none}
 @media (max-width:600px){nav{gap:4px 16px}nav a{padding:4px 0;font-size:.95rem}header .wrap{row-gap:6px}.frame{padding:40px 18px;border-width:7px}section{padding:56px 0}}
-.hero-art{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;margin:-24px 0 32px}
-@media (max-width:600px){.hero-art{height:62vw;object-fit:cover;object-position:center 70%}}
+.lineup{padding:0;position:relative}.hero-art{display:block;width:100%;height:auto;max-height:82vh;object-fit:cover}.lineup-cap{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;font-family:'Inter',sans-serif;font-weight:800;letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:#FFF6EE;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+@media (max-width:600px){.hero-art{height:62vw;object-fit:cover;object-position:center 70%}.lineup-cap{position:static;background:var(--cobalt);padding:12px 0 0;letter-spacing:.2em}}
 </style>
 </head>
 <body>
@@ -112,7 +112,6 @@ footer .display{text-shadow:none}
 
 <main id="top">
 <section class="hero">
-<img class="hero-art" src="hero-jars.jpg" width="2400" height="1230" alt="Four amber glass HOT GUT jars, Mild, Medium, Hot and Maple, with art-printed black lids, standing in a psychedelic landscape of wavy rainbow sky and striped hills">
 <div class="wrap">
 <div class="frame">
 <p class="pill">CHAI SPICE</p>
@@ -128,6 +127,11 @@ footer .display{text-shadow:none}
 <a class="btn" href="https://instagram.com/hotgutchai" target="_blank" rel="noopener">Follow @hotgutchai</a>
 </div>
 </div>
+</section>
+
+<section class="lineup" aria-label="The lineup">
+<img class="hero-art" src="hero-jars.jpg" width="2400" height="1230" alt="Four amber glass HOT GUT jars, Mild, Medium, Hot and Maple, with art-printed black lids, standing in a psychedelic landscape of wavy rainbow sky and striped hills">
+<p class="lineup-cap">Mild · Medium · Hot · Maple</p>
 </section>
 
 <section class="band" id="inside">
