@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOT GUT | Organic Chai Spice Blend</title>
-<meta name="description" content="HOT GUT organic chai spice blend. Ceylon cinnamon, ginger, cayenne, black pepper, turmeric, cardamom, cloves and nutmeg. Gut feelings only.">
-<meta property="og:title" content="HOT GUT | Organic Chai Spice Blend">
-<meta property="og:description" content="Eight organic spices. Half a teaspoon. Gut feelings only.">
+<title>HOT GUT | Chai Spice Blend</title>
+<meta name="description" content="HOT GUT chai spice blend, made from organic spices. Ceylon cinnamon, ginger, cayenne, black pepper, turmeric, cardamom, cloves and nutmeg. Gut feelings only.">
+<meta property="og:title" content="HOT GUT | Chai Spice Blend">
+<meta property="og:description" content="Eight spices. Half a teaspoon. Gut feelings only.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Space+Mono:wght@400;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&display=swap" rel="stylesheet">
 <style>
 :root{--pink:#F7C8D6;--cobalt:#1F3FBF;--red:#E5412D;--yellow:#FFC93C;--cream:#FFF6EE}
 *{box-sizing:border-box}
@@ -54,6 +54,21 @@ footer .display{color:var(--yellow);font-size:2rem;text-shadow:3px 3px 0 var(--r
 footer p{margin:10px 0 0}
 footer a{color:var(--pink)}
 .fine{font-size:.85rem;opacity:.85;max-width:640px;margin:18px auto 0}
+.lab{background-color:var(--cream);background-image:linear-gradient(rgba(31,63,191,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,63,191,.07) 1px,transparent 1px);background-size:26px 26px}
+.kicker{font-family:'Space Mono',monospace;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+.lab h2{text-shadow:4px 4px 0 var(--pink)}
+.lab .intro{max-width:640px;font-size:1.15rem;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--cobalt);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:6px 6px 0 var(--pink)}
+.card .fig{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.15em;color:var(--cobalt);opacity:.75}
+.card h3{font-family:'Bowlby One',sans-serif;font-weight:400;font-size:1.4rem;margin:0;line-height:1.1}
+.card .tag{font-style:italic;font-weight:800;color:var(--red);margin:0}
+.card .compound{align-self:flex-start;font-family:'Space Mono',monospace;font-size:.78rem;background:var(--cobalt);color:var(--yellow);border-radius:999px;padding:3px 12px}
+.card p.fact{margin:0;font-size:1rem}
+.card sup a{font-family:'Space Mono',monospace;font-size:.7rem;text-decoration:none}
+.labnote{margin-top:34px;border-top:2px dashed var(--cobalt);padding-top:20px;font-size:.95rem}
+.labnote ol{font-family:'Space Mono',monospace;font-size:.78rem;padding-left:20px;margin:12px 0 0}
+.labnote li{margin-bottom:6px}
 @media (max-width:600px){.frame{padding:40px 18px;border-width:7px}section{padding:56px 0}}
 </style>
 </head>
@@ -64,6 +79,7 @@ footer a{color:var(--pink)}
 <a class="logo" href="#top">HOT GUT</a>
 <nav aria-label="Main">
 <a href="#inside">What's inside</a>
+<a href="#science">The science</a>
 <a href="#how">How to use</a>
 <a href="https://instagram.com/hotgutchai" target="_blank" rel="noopener">Instagram</a>
 </nav>
@@ -74,16 +90,17 @@ footer a{color:var(--pink)}
 <section class="hero">
 <div class="wrap">
 <div class="frame">
-<p class="pill">ORGANIC CHAI</p>
+<p class="pill">CHAI SPICE</p>
 <svg width="170" height="152" viewBox="0 0 190 170" role="img" aria-label="Steaming red mug">
 <g fill="none" stroke="#1F3FBF" stroke-width="7" stroke-linecap="round"><path d="M70 10 C60 24, 80 32, 70 46"/><path d="M98 4 C88 18, 108 26, 98 40"/><path d="M126 10 C116 24, 136 32, 126 46"/></g>
 <path d="M40 62 L160 62 L150 150 C149 160, 140 166, 130 166 L70 166 C60 166, 51 160, 50 150 Z" fill="#E5412D" stroke="#1F3FBF" stroke-width="7" stroke-linejoin="round"/>
 <path d="M158 80 C186 80, 186 126, 152 124" fill="none" stroke="#1F3FBF" stroke-width="7" stroke-linecap="round"/>
 <path d="M62 96 L138 96" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/>
 </svg>
+<p style="margin:0 0 -8px;font-style:italic;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:var(--cobalt)">Chai, gorgeous.</p>
 <h1 class="display">HOT<br>GUT</h1>
 <p class="slogan">gut feelings only</p>
-<p class="lede">An organic chai spice blend, hand-mixed in small batches. Eight warming spices, half a teaspoon, and your coffee or tea gets a whole personality.</p>
+<p class="lede">A chai spice blend, hand-mixed in small batches from organic spices. Eight warming spices, half a teaspoon, and your coffee or tea gets a whole personality.</p>
 <a class="btn" href="https://instagram.com/hotgutchai" target="_blank" rel="noopener">Follow @hotgutchai</a>
 </div>
 </div>
@@ -100,20 +117,54 @@ footer a{color:var(--pink)}
 <li>Turmeric<span>golden &amp; earthy</span></li>
 <li>Cardamom<span>floral &amp; fancy</span></li>
 <li>Cloves<span>deep &amp; cozy</span></li>
-<li>Nutmeg<span>holiday energy</span></li>
+<li>Nutmeg<span>soft &amp; nutty</span></li>
 </ul>
-<p class="note">All organic. No sugar, no fillers. That's the whole list.</p>
+<p class="note">Every spice is organic. No sugar, no fillers. That's the whole list.</p>
+</div>
+</section>
+
+<section class="lab" id="science">
+<div class="wrap">
+<p class="kicker">Lab notes · Science meets chic</p>
+<h2 class="display">The science, but make it cute</h2>
+<p class="intro">Every spice in the jar earned its spot. A little science, a lot of flavor. Receipts below.</p>
+<div class="cards">
+<article class="card"><span class="fig">FIG. 01</span><h3>Ginger</h3><p class="tag">the mover</p><span class="compound">gingerols</span><p class="fact">Studied for its role in supporting healthy digestion and everyday tummy comfort.<sup><a href="#ref1">[1]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 02</span><h3>Turmeric</h3><p class="tag">the main character</p><span class="compound">curcumin</span><p class="fact">One of the most researched spices on the planet, especially when it comes to digestive comfort.<sup><a href="#ref2">[2]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 03</span><h3>Black Pepper</h3><p class="tag">the plus-one</p><span class="compound">piperine</span><p class="fact">Research shows piperine helps your body absorb turmeric's curcumin. Iconic duo.<sup><a href="#ref3">[3]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 04</span><h3>Cayenne</h3><p class="tag">the "hot" in hot gut</p><span class="compound">capsaicin</span><p class="fact">Researchers have looked at how it interacts with the gut. We just like the kick.<sup><a href="#ref4">[4]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 05</span><h3>Ceylon Cinnamon</h3><p class="tag">the sweet talker</p><span class="compound">cinnamaldehyde</span><p class="fact">A classic digestive warmer in traditional kitchens around the world.<sup><a href="#ref5">[5]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 06</span><h3>Cardamom</h3><p class="tag">the fancy one</p><span class="compound">1,8-cineole</span><p class="fact">A traditional after-meal favorite for centuries. Modern research is still catching up to grandma.<sup><a href="#ref6">[6]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 07</span><h3>Cloves</h3><p class="tag">the bodyguard</p><span class="compound">eugenol</span><p class="fact">Rich in eugenol, a compound scientists love to study. Human research is still early.<sup><a href="#ref7">[7]</a></sup></p></article>
+<article class="card"><span class="fig">FIG. 08</span><h3>Nutmeg</h3><p class="tag">the cozy finish</p><span class="compound">myristicin</span><p class="fact">Studied alongside its spice friends for supporting natural digestion. A pinch is plenty.<sup><a href="#ref8">[8]</a></sup></p></article>
+</div>
+<div class="labnote">
+<p><strong>The fine print, because we're nerds.</strong> Most studies used concentrated or supplement-level doses. HOT GUT is a culinary spice blend used at ½ teaspoon, so think daily ritual, not prescription. Pregnant, nursing or taking medication? Check with your clinician first. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease.</p>
+<ol>
+<li id="ref1">Hu ML et al. Effect of ginger on gastric motility and symptoms of functional dyspepsia. World J Gastroenterol. 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21218090/" target="_blank" rel="noopener">PubMed</a></li>
+<li id="ref2">Kongkam P et al. Curcumin and proton pump inhibitors for functional dyspepsia: a randomised, double blind controlled trial. BMJ Evid Based Med. 2023. <a href="https://bmjgroup.com/turmeric-may-be-as-good-for-treating-indigestion-as-drug-to-curb-excess-stomach-acid" target="_blank" rel="noopener">BMJ summary</a></li>
+<li id="ref3">Shoba G et al. Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers. Planta Med. 1998. <a href="https://pubmed.ncbi.nlm.nih.gov/9619120/" target="_blank" rel="noopener">PubMed</a></li>
+<li id="ref4">Bortolotti M et al. The treatment of functional dyspepsia with red pepper. Aliment Pharmacol Ther. 2002. <a href="https://doi.org/10.1046/j.1365-2036.2002.01280.x" target="_blank" rel="noopener">DOI</a></li>
+<li id="ref5">Pharmacological properties and medicinal uses of Cinnamomum: a review. 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/31646653/" target="_blank" rel="noopener">PubMed</a></li>
+<li id="ref6">Botany, traditional uses, phytochemistry and biological activities of cardamom: a critical review. J Ethnopharmacol. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/31541721/" target="_blank" rel="noopener">PubMed</a></li>
+<li id="ref7">Clove (Syzygium aromaticum): a review of its uses in diet, medicine and functional foods. Front Pharmacol. 2021. <a href="https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.793200/pdf" target="_blank" rel="noopener">Frontiers</a></li>
+<li id="ref8">Platel K, Srinivasan K. Digestive stimulant action of spices: a myth or reality? Indian J Med Res. 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/15218978/" target="_blank" rel="noopener">PubMed</a></li>
+</ol>
+</div>
 </div>
 </section>
 
 <section id="how">
 <div class="wrap">
 <h2 class="display center">How to use</h2>
+<p class="center slogan" style="font-size:1.6rem;margin:-8px 0 30px">Best in a French press. Great in everything.</p>
+<p class="center" style="font-family:'Bowlby One',sans-serif;font-size:1.2rem;margin:-18px 0 30px">½ tsp per cup (8 oz). Like it bold? Up to 1 tsp.</p>
 <div class="steps">
-<div class="step"><div class="num">1</div><h3>Scoop</h3><p>Add ½ teaspoon to your coffee grounds or loose tea.</p></div>
-<div class="step"><div class="num">2</div><h3>Press</h3><p>Brew it in a French press like you normally would.</p></div>
-<div class="step"><div class="num">3</div><h3>Sip</h3><p>Add milk or sweetener if you like. Feel very main character.</p></div>
+<div class="step"><div class="num">1</div><h3>French press <span style="color:var(--red)">(best)</span></h3><p>Add ½ tsp per cup to your coffee grounds or tea. Brew, then press.</p></div>
+<div class="step"><div class="num">2</div><h3>Simmer &amp; strain</h3><p>Simmer ½ tsp per cup with tea or milk for 3 to 5 minutes, then strain.</p></div>
+<div class="step"><div class="num">3</div><h3>Quick stir</h3><p>Stir ½ tsp into a cup of hot coffee, tea or milk. Give it a swirl, because spices settle.</p></div>
 </div>
+<p class="note center">Bonus: oatmeal, smoothies, lattes and banana bread.</p>
 </div>
 </section>
 
@@ -121,7 +172,7 @@ footer a{color:var(--pink)}
 <div class="wrap center">
 <h2 class="display">A different saying on every jar</h2>
 <div class="sayings">
-<span>gut feelings only</span><span>chai, gorgeous</span><span>chai, darling</span><span>a hug in a mug</span><span>trust your gut</span><span>sip happens</span><span>main character chai</span><span>your gut's bestie</span>
+<span>gut feelings only</span><span>chai, darling</span><span>a hug in a mug</span><span>trust your gut</span><span>sip happens</span><span>main character chai</span><span>your gut's bestie</span><span>warm belly, warm heart</span><span>spicy &amp; thriving</span><span>glow-getter energy</span><span>main character energy</span>
 </div>
 <p class="note">Collect them all. Shop opening soon at hotgut.shop. Follow <a href="https://instagram.com/hotgutchai" target="_blank" rel="noopener">@hotgutchai</a> to hear first.</p>
 </div>
