@@ -113,7 +113,7 @@ nav a:hover{color:var(--red)}
 <style>
 .founder{position:relative;padding:clamp(44px,6vw,96px) 0;background:linear-gradient(rgba(255,244,230,.82),rgba(255,244,230,.82)),url(assets/gut-fade-e.jpg) center/cover,var(--cream)}
 .founder .grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.phone{background:var(--cob);border:10px solid var(--red);padding:10px;box-shadow:0 22px 50px rgba(31,63,191,.28);transform:rotate(-2deg)}
+.phone{background:var(--cob);border:10px solid var(--red);padding:10px;box-shadow:0 22px 50px rgba(31,63,191,.28)}
 .phone video{display:block;width:100%;aspect-ratio:9/16;height:auto;background:#000;object-fit:cover}
 .phone p{margin:8px 2px 0;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:13px;color:var(--cream)}
 .founder h2{font-size:clamp(46px,6.5vw,80px);margin-bottom:6px}
@@ -127,10 +127,11 @@ nav a:hover{color:var(--red)}
 <section class="founder" id="founder">
 <div class="wrap grid">
 <div class="phone">
-<video controls playsinline preload="metadata" poster="assets/founder-poster.jpg" aria-label="Ashley shows how she makes her daily chai">
-<source src="assets/founder.mp4" type="video/mp4">
+<video id="founderVid" controls playsinline preload="metadata" poster="assets/founder-poster.jpg?v=2" aria-label="Ashley shows how she makes her daily chai">
+<source src="assets/founder.mp4#t=4" type="video/mp4">
 </video>
 <p>Ashley's daily chai ritual</p>
+<script>(function(){var v=document.getElementById("founderVid");if(!v)return;var S=4;function go(){if(v.currentTime<S)try{v.currentTime=S}catch(e){}}v.addEventListener("loadedmetadata",go);v.addEventListener("ended",function(){v.currentTime=S});})();</script>
 </div>
 <div>
 <h2 class="t">Meet the maker</h2>
