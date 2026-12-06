@@ -287,6 +287,7 @@ nav a:hover{color:var(--red)}
 <input type="hidden" name="_subject" value="New HOT GUT preorder">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://hotgut.shop/?ordered=1#preorder">
 <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
 <div class="otwo">
@@ -305,6 +306,7 @@ nav a:hover{color:var(--red)}
 <div class="opts"><label><input type="radio" name="Payment" value="Venmo" required> Venmo</label><label><input type="radio" name="Payment" value="Cash App"> Cash App</label><label><input type="radio" name="Payment" value="Card"> Card</label></div>
 </fieldset>
 <label>Gift note (optional)<textarea name="Gift note"></textarea></label>
+<p id="orderErr" hidden style="color:var(--red);text-align:center;margin:0;font-weight:600">Pick at least one jar.</p>
 <button class="btn" type="submit">Reserve my jars</button>
 <p class="ofine">No payment now. I'll email you to confirm your order, price and pickup or ship date.</p>
 </form>
@@ -316,11 +318,10 @@ nav a:hover{color:var(--red)}
 </div>
 </div>
 </section>
-<script>(function(){var f=document.getElementById("orderForm");if(!f)return;var a=document.getElementById("addrWrap");
-f.addEventListener("change",function(e){if(e.target.name==="Delivery"){var ship=e.target.value==="Ship to me";a.hidden=!ship;a.querySelector("textarea").required=ship;}});
-f.addEventListener("submit",function(e){e.preventDefault();var o=+f["Original jars"].value,m=+f["Maple jars"].value;if(o+m===0){alert("Pick at least one jar.");return;}
-var b=f.querySelector("button");b.disabled=true;b.textContent="Sending...";
-fetch("https://formsubmit.co/ajax/hotgutchai@gmail.com",{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)}).then(function(r){return r.json()}).then(function(){f.hidden=true;document.getElementById("orderThanks").hidden=false;}).catch(function(){b.disabled=false;b.textContent="Reserve my jars";alert("Something went wrong. Please DM @hotgutchai on Instagram.");});});})();</script>
+<script>(function(){var f=document.getElementById("orderForm");if(!f)return;var a=document.getElementById("addrWrap"),t=document.getElementById("orderThanks"),err=document.getElementById("orderErr");
+if(/[?&]ordered=1/.test(location.search)){f.hidden=true;t.hidden=false;}
+f.addEventListener("change",function(e){if(e.target.name==="Delivery"){var ship=e.target.value==="Ship to me";a.hidden=!ship;a.querySelector("textarea").required=ship;}err.hidden=true;});
+f.addEventListener("submit",function(e){var o=+f["Original jars"].value,m=+f["Maple jars"].value;if(o+m===0){e.preventDefault();err.hidden=false;return;}var b=f.querySelector("button");b.textContent="Sending...";});})();</script>
 
 </main>
 
