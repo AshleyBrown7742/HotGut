@@ -276,6 +276,8 @@ nav a:hover{color:var(--red)}
 .order .thanks{text-align:center}
 .order .thanks p{font-size:19px;color:var(--ink)}
 .order .hp{position:absolute;left:-9999px}
+.order .gform{display:block;width:100%;height:1750px;border:0;background:transparent}
+@media(max-width:560px){.order .gform{height:1950px}}
 @media(max-width:560px){.order .otwo{grid-template-columns:1fr}}
 </style>
 <section class="order" id="preorder">
@@ -283,45 +285,12 @@ nav a:hover{color:var(--red)}
 <div class="ocard">
 <h2 class="t">Preorder</h2>
 <p class="osub">Small first batch. Once it's gone, it's gone.</p>
-<form id="orderForm" action="https://formsubmit.co/hotgutchai@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New HOT GUT preorder">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://hotgut.shop/?ordered=1#preorder">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<label>Your name<input type="text" name="Name" required autocomplete="name"></label>
-<div class="otwo">
-<label>Email<input type="email" name="email" required autocomplete="email"></label>
-<label>Phone<input type="tel" name="Phone" autocomplete="tel"></label>
-</div>
-<div class="otwo">
-<label>Original jars<select name="Original jars" required><option>0</option><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-<label>Maple jars<select name="Maple jars" required><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-</div>
-<fieldset><legend>Pickup or shipping?</legend>
-<div class="opts"><label><input type="radio" name="Delivery" value="Local pickup (Fall River)" required> Local pickup</label><label><input type="radio" name="Delivery" value="Ship to me"> Ship to me</label></div>
-</fieldset>
-<label id="addrWrap" hidden>Shipping address<textarea name="Shipping address" autocomplete="street-address"></textarea></label>
-<fieldset><legend>How will you pay?</legend>
-<div class="opts"><label><input type="radio" name="Payment" value="Venmo" required> Venmo</label><label><input type="radio" name="Payment" value="Cash App"> Cash App</label><label><input type="radio" name="Payment" value="Card"> Card</label></div>
-</fieldset>
-<label>Gift note (optional)<textarea name="Gift note"></textarea></label>
-<p id="orderErr" hidden style="color:var(--red);text-align:center;margin:0;font-weight:600">Pick at least one jar.</p>
-<button class="btn" type="submit">Reserve my jars</button>
-<p class="ofine">No payment now. I'll email you to confirm your order, price and pickup or ship date.</p>
-</form>
-<div class="thanks" id="orderThanks" hidden>
-<p class="t" style="font-size:56px;color:var(--cob)">You're in!</p>
-<p>Thank you. Your jars are reserved. Watch your email, I'll be in touch soon to confirm everything.</p>
-<p style="font-style:italic;color:var(--red)">Chai, gorgeous. xo, Ashley</p>
-</div>
+<iframe class="gform" src="https://docs.google.com/forms/d/e/1FAIpQLSfL2gjI7LRbgaIUHXtGqQbAXQU6gaM1MOV_Z6wt7Juf11Sc0Q/viewform?embedded=true" title="HOT GUT preorder form" loading="lazy">Loading…</iframe>
+<p class="ofine">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfL2gjI7LRbgaIUHXtGqQbAXQU6gaM1MOV_Z6wt7Juf11Sc0Q/viewform" target="_blank" rel="noopener">Open it here</a>.</p>
 </div>
 </div>
 </section>
-<script>(function(){var f=document.getElementById("orderForm");if(!f)return;var a=document.getElementById("addrWrap"),t=document.getElementById("orderThanks"),err=document.getElementById("orderErr");
-if(/[?&]ordered=1/.test(location.search)){f.hidden=true;t.hidden=false;}
-f.addEventListener("change",function(e){if(e.target.name==="Delivery"){var ship=e.target.value==="Ship to me";a.hidden=!ship;a.querySelector("textarea").required=ship;}err.hidden=true;});
-f.addEventListener("submit",function(e){var o=+f["Original jars"].value,m=+f["Maple jars"].value;if(o+m===0){e.preventDefault();err.hidden=false;return;}var b=f.querySelector("button");b.textContent="Sending...";});})();</script>
+
 
 </main>
 
