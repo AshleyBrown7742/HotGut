@@ -127,11 +127,11 @@ nav a:hover{color:var(--red)}
 <section class="founder" id="founder">
 <div class="wrap grid">
 <div class="phone">
-<video id="founderVid" controls playsinline preload="metadata" poster="assets/founder-poster.jpg?v=2" aria-label="Ashley shows how she makes her daily chai">
-<source src="assets/founder.mp4#t=4" type="video/mp4">
+<video id="founderVid" controls playsinline preload="metadata" poster="assets/founder-poster.jpg?v=3" aria-label="Ashley shows how she makes her daily chai">
+<source src="assets/founder.mp4" type="video/mp4">
 </video>
 <p>Ashley's daily chai ritual</p>
-<script>(function(){var v=document.getElementById("founderVid");if(!v)return;var S=4;function go(){if(v.currentTime<S)try{v.currentTime=S}catch(e){}}v.addEventListener("loadedmetadata",go);v.addEventListener("ended",function(){v.currentTime=S});})();</script>
+<script>(function(){var v=document.getElementById("founderVid");if(!v)return;var S=4,first=true;v.addEventListener("play",function(){if(first){first=false;if(v.currentTime<S)try{v.currentTime=S}catch(e){}}});v.addEventListener("ended",function(){first=true;v.currentTime=0;v.load()});})();</script>
 </div>
 <div>
 <h2 class="t">Meet the maker</h2>
